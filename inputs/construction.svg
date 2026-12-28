@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 480" font-family="sans-serif" font-size="16" fill="#212521">
+<title>D–03 结构标注</title>
+<rect width="980" height="480" fill="#f7f7f4"/>
+<text x="32" y="40" font-size="20" font-weight="bold">STAK　D–03　 /　柜体与滑轨　·　mm</text>
+<g transform="translate(70,108)">
+ <rect width="340" height="216" rx="5" fill="#e0e0d9" stroke="#393c39"/>
+ <rect x="12" y="14" width="315" height="60" rx="4" fill="#fafaf6" stroke="#393c39"/>
+ <rect x="12" y="78" width="315" height="60" rx="4" fill="#f05423" stroke="#393c39"/>
+ <rect x="12" y="142" width="315" height="60" rx="4" fill="#fafaf6" stroke="#393c39"/>
+ <path d="M115 44h111m-111 64h111m-111 64h111" stroke="#242825" stroke-width="16"/>
+ <path d="M18 222h20m265 0h20" stroke="#242825" stroke-width="10"/>
+ <path d="M0 -7v-20m0 10h340m0 -10v20M340 44h25m-25 64h25m-25 64h25" stroke="#393c39" fill="none"/>
+ <text x="148" y="-25">340</text>
+ <text x="370" y="50">183</text><text x="370" y="114">119</text><text x="370" y="178">55</text>
+ <text x="0" y="263">正视图 · 从着地面量至抽屉中心</text>
+</g>
+<g transform="translate(520,108)">
+ <rect x="180" width="252" height="216" rx="5" fill="#e0e0d9" stroke="#393c39"/>
+ <rect x="186" y="111" width="240" height="12" fill="#606460"/>
+ <rect x="6" y="94" width="240" height="12" fill="#f05423"/>
+ <path d="M6 90V62m0 10h240m0-10v28M186 128v50m0-10h60m0 10v-50" stroke="#393c39" fill="none"/>
+ <text x="66" y="53">活动轨　240</text>
+ <text x="290" y="103">固定导轨</text>
+ <text x="185" y="196">最少 60</text>
+ <path d="M156 168H16l8 -7m-8 7 8 7" stroke="#393c39" fill="none"/>
+ <text x="52" y="196">拉开 +Z</text>
+ <text y="263">右视图 · 限位时仍有一段啮合</text>
+</g>
+<text x="70" y="436" fill="#626660">宽度、导轨和抽屉层距为示意参数。此图不作生产或工程用途。</text>
+</svg>

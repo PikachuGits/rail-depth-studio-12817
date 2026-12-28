@@ -1,0 +1,4880 @@
+[
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-base.png"
+  },
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M419.6082110074049 496.41944849101895 L475.6082110074049 537.419448491019 H509.6082110074049 M419.6082110074049 493.41944849101895 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 23223,
+      "covered": 166267,
+      "hash": -332911443,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-base.png"
+  },
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-base.png"
+  },
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      166267,
+      23223,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-base.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "1280-205.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M359.62903656289296 532.5254458801659 L415.62903656289296 573.5254458801659 H449.62903656289296 M359.62903656289296 529.5254458801659 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 24750,
+      "covered": 185045,
+      "hash": -250119322,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-205.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-205.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      185045,
+      24750,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-205.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "F2",
+    "action": "超限位反馈且画面发生变化",
+    "expected": "超出 25 mm、模型像素变化",
+    "actual": "已限位，目标超出 25 mm",
+    "result": "是",
+    "screenshot": "1280-205.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-return.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M419.6082110074049 496.41944849101895 L475.6082110074049 537.419448491019 H509.6082110074049 M419.6082110074049 493.41944849101895 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 23223,
+      "covered": 166267,
+      "hash": -332911443,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-return.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-return.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      166267,
+      23223,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-return.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "V2",
+    "action": "复原模型帧",
+    "expected": -332911443,
+    "actual": -332911443,
+    "result": "是",
+    "screenshot": "1280-return.png"
+  },
+  {
+    "width": 1280,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 \"\" 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      -332911443
+    ],
+    "result": "是",
+    "screenshot": "1280-bad0.png"
+  },
+  {
+    "width": 1280,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 -2 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      -332911443
+    ],
+    "result": "是",
+    "screenshot": "1280-bad1.png"
+  },
+  {
+    "width": 1280,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 \"no\" 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      -332911443
+    ],
+    "result": "是",
+    "screenshot": "1280-bad2.png"
+  },
+  {
+    "width": 1280,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 241 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      -332911443
+    ],
+    "result": "是",
+    "screenshot": "1280-bad3.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=0 滑轨剩余啮合原值",
+    "expected": 240,
+    "actual": 240,
+    "result": "是",
+    "screenshot": "1280-limit-0.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 240，抽出 0，各项误差 < 1e-6",
+    "actual": {
+      "x": 0,
+      "actual": 0,
+      "remaining": 240,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M507.16402446489957 443.71298826747045 L563.1640244648995 484.71298826747045 H597.1640244648995 M507.16402446489957 440.71298826747045 v6",
+      "cap": "WebGL2 就绪",
+      "length": "0 mm",
+      "remainingText": "240",
+      "actualText": "0",
+      "input": "0",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 180 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 19669,
+      "covered": 158408,
+      "hash": -445841719,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-limit-0.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      0,
+      "0",
+      "240",
+      1
+    ],
+    "actual": [
+      "0",
+      "0",
+      "240",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-0.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      158408,
+      19669,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-0.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=179.125 滑轨剩余啮合原值",
+    "expected": 60.875,
+    "actual": 60.875,
+    "result": "是",
+    "screenshot": "1280-limit-179.125.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60.875，抽出 179.125，各项误差 < 1e-6",
+    "actual": {
+      "x": 179.125,
+      "actual": 179.125,
+      "remaining": 60.875,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 179.125,
+          "front": 299.125,
+          "rear": 59.125,
+          "depth": 240,
+          "inside": 60.875,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M360.4377309021372 532.0386316488633 L416.4377309021372 573.0386316488633 H450.4377309021372 M360.4377309021372 529.0386316488633 v6",
+      "cap": "WebGL2 就绪",
+      "length": "179.13 mm",
+      "remainingText": "60.88",
+      "actualText": "179.13",
+      "input": "179.125",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 0.88 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 24755,
+      "covered": 184771,
+      "hash": 1635896688,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-limit-179.125.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      179.125,
+      "179.13",
+      "60.88",
+      1
+    ],
+    "actual": [
+      "179.125",
+      "179.13",
+      "60.88",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-179.125.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      184771,
+      24755,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-179.125.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=180 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "1280-limit-180.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 180,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M359.62903656289296 532.5254458801659 L415.62903656289296 573.5254458801659 H449.62903656289296 M359.62903656289296 529.5254458801659 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "180",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已到达限位，保留 60 mm 啮合",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 24750,
+      "covered": 185045,
+      "hash": -250119322,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-limit-180.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      180,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "180",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-180.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      185045,
+      24750,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-180.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=240 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "1280-limit-240.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 240,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M359.62903656289296 532.5254458801659 L415.62903656289296 573.5254458801659 H449.62903656289296 M359.62903656289296 529.5254458801659 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "240",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 60 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 24750,
+      "covered": 185045,
+      "hash": -250119322,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-limit-240.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      240,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "240",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-240.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      185045,
+      24750,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-limit-240.png"
+  },
+  {
+    "width": 1280,
+    "step": "边界",
+    "code": "Q3",
+    "action": "目标 205 与 240 停于同一位置",
+    "expected": -250119322,
+    "actual": -250119322,
+    "result": "是",
+    "screenshot": "1280-limit-240.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "1280-side.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": true
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M124.9069767441857 372.5627906976744 V310.5627906976744 v4 H344.25581395348803 v-4 V372.5627906976744",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 922,
+      "covered": 94678,
+      "hash": -1926900191,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-side.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-side.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      94678,
+      922,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-side.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "V3",
+    "action": "正交视图与测量长度",
+    "expected": "相机切换，刻线投影误差 < 1e-6",
+    "actual": [
+      {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": true
+      },
+      0
+    ],
+    "result": "是",
+    "screenshot": "1280-side.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "1280-zoom.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1.12,
+        "side": true
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 2.842170943040401e-14,
+      "plane": "block",
+      "path": "M92.73581395348793 372.27032558139535 V310.27032558139535 v4 H338.4065116279066 v-4 V372.27032558139535",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 1156,
+      "covered": 118745,
+      "hash": 1128965948,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-zoom.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-zoom.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      118745,
+      1156,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-zoom.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "F4",
+    "action": "放大不改行程",
+    "expected": "比例 >1，内容不变",
+    "actual": 1.12,
+    "result": "是",
+    "screenshot": "1280-zoom.png"
+  },
+  {
+    "width": 1280,
+    "step": "侧视",
+    "code": "F4",
+    "action": "视角复位保留目标",
+    "expected": [
+      205,
+      -250119322
+    ],
+    "actual": [
+      205,
+      -250119322
+    ],
+    "result": "是",
+    "screenshot": "1280-home.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=199 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "1280-drag.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 199,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": 1,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M359.62903656289296 532.5254458801659 L415.62903656289296 573.5254458801659 H449.62903656289296 M359.62903656289296 529.5254458801659 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "199",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 19 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 24750,
+      "covered": 185045,
+      "hash": -250119322,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-drag.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      199,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "199",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-drag.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      185045,
+      24750,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-drag.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F5",
+    "action": "拖动三维拉手",
+    "expected": "抽出量 >112 且选择第二层",
+    "actual": [
+      180,
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-drag.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F6",
+    "action": "拖动背景",
+    "expected": "改变镜头，未选别层或改变目标",
+    "actual": [
+      {
+        "yaw": 55.84,
+        "pitch": 24.9,
+        "zoom": 1,
+        "side": false
+      },
+      1,
+      199
+    ],
+    "result": "是",
+    "screenshot": "1280-orbit.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-first.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 0,
+      "selection": 0,
+      "rails": [
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M420.1690958402881 409.78240648501065 L476.1690958402881 450.78240648501065 H510.1690958402881 M420.1690958402881 406.78240648501065 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第一层 · 六支彩铅、钢尺与橡皮",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "0",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 23766,
+      "covered": 166359,
+      "hash": 1411561585,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-first.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      0
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      0
+    ],
+    "result": "是",
+    "screenshot": "1280-first.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      166359,
+      23766,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-first.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F6",
+    "action": "点击可见上层拉手",
+    "expected": 0,
+    "actual": 0,
+    "result": "是",
+    "screenshot": "1280-first.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F6",
+    "action": "点击遮住中层的外壳",
+    "expected": "仍为第一层",
+    "actual": [
+      0,
+      0
+    ],
+    "result": "是",
+    "screenshot": "1280-plate.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-third.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 2,
+      "selection": 2,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M419.0700158258033 579.5517348753227 L475.0700158258033 620.5517348753227 H509.0700158258033 M419.0700158258033 576.5517348753227 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第三层 · 比例尺与三支针管笔",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "2",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 22046,
+      "covered": 184432,
+      "hash": -850799821,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-third.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      2
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      2
+    ],
+    "result": "是",
+    "screenshot": "1280-third.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      184432,
+      22046,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-third.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=113 滑轨剩余啮合原值",
+    "expected": 127,
+    "actual": 127,
+    "result": "是",
+    "screenshot": "1280-slider.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 127，抽出 113，各项误差 < 1e-6",
+    "actual": {
+      "x": 113,
+      "actual": 113,
+      "remaining": 127,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 2,
+      "selection": 2,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 113,
+          "front": 233,
+          "rear": -7,
+          "depth": 240,
+          "inside": 127,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M418.24485264069295 580.1036564127281 L474.24485264069295 621.1036564127281 H508.24485264069295 M418.24485264069295 577.1036564127281 v6",
+      "cap": "WebGL2 就绪",
+      "length": "113 mm",
+      "remainingText": "127",
+      "actualText": "113",
+      "input": "113",
+      "detail": "第三层 · 比例尺与三支针管笔",
+      "message": "距限位还有 67 mm",
+      "error": "",
+      "selected": "2",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 22078,
+      "covered": 184731,
+      "hash": 74673857,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-slider.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      113,
+      "113",
+      "127",
+      2
+    ],
+    "actual": [
+      "113",
+      "113",
+      "127",
+      2
+    ],
+    "result": "是",
+    "screenshot": "1280-slider.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      184731,
+      22078,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-slider.png"
+  },
+  {
+    "width": 1280,
+    "step": "拨动",
+    "code": "F7",
+    "action": "档位控件键盘 +1",
+    "expected": 113,
+    "actual": 113,
+    "result": "是",
+    "screenshot": "1280-slider.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-reset1.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M419.6082110074049 496.41944849101895 L475.6082110074049 537.419448491019 H509.6082110074049 M419.6082110074049 493.41944849101895 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 23223,
+      "covered": 166267,
+      "hash": -332911443,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-reset1.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-reset1.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      166267,
+      23223,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-reset1.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "F8",
+    "action": "第 1 次重置，清除选中项",
+    "expected": [
+      -332911443,
+      null
+    ],
+    "actual": [
+      -332911443,
+      null
+    ],
+    "result": "是",
+    "screenshot": "1280-reset1.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-reset2.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M419.6082110074049 496.41944849101895 L475.6082110074049 537.419448491019 H509.6082110074049 M419.6082110074049 493.41944849101895 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 23223,
+      "covered": 166267,
+      "hash": -332911443,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-reset2.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-reset2.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      166267,
+      23223,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-reset2.png"
+  },
+  {
+    "width": 1280,
+    "step": "连续复位",
+    "code": "F8",
+    "action": "第 2 次重置，清除选中项",
+    "expected": [
+      -332911443,
+      null
+    ],
+    "actual": [
+      -332911443,
+      null
+    ],
+    "result": "是",
+    "screenshot": "1280-reset2.png"
+  },
+  {
+    "width": 1280,
+    "step": "启动错误",
+    "code": "F9",
+    "action": "启动 missing",
+    "expected": " x ",
+    "actual": "case.json 的 x 应为 0 到 240 之间的数值。",
+    "result": "是",
+    "screenshot": "1280-missing.png"
+  },
+  {
+    "width": 1280,
+    "step": "启动错误",
+    "code": "F9",
+    "action": "启动 string",
+    "expected": " x ",
+    "actual": "case.json 的 x 应为 0 到 240 之间的数值。",
+    "result": "是",
+    "screenshot": "1280-string.png"
+  },
+  {
+    "width": 1280,
+    "step": "启动错误",
+    "code": "F9",
+    "action": "启动 gl",
+    "expected": "WebGL2",
+    "actual": "未检测到 WebGL2。请在 Chromium 开启硬件加速或切换支持 WebGL2 的设备。",
+    "result": "是",
+    "screenshot": "1280-gl.png"
+  },
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-cold1.png"
+  },
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M419.6082110074049 496.41944849101895 L475.6082110074049 537.419448491019 H509.6082110074049 M419.6082110074049 493.41944849101895 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 23223,
+      "covered": 166267,
+      "hash": -332911443,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-cold1.png"
+  },
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-cold1.png"
+  },
+  {
+    "width": 1280,
+    "step": 1,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      166267,
+      23223,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-cold1.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "1280-cold2.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M359.62903656289296 532.5254458801659 L415.62903656289296 573.5254458801659 H449.62903656289296 M359.62903656289296 529.5254458801659 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 24750,
+      "covered": 185045,
+      "hash": -250119322,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-cold2.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-cold2.png"
+  },
+  {
+    "width": 1280,
+    "step": 2,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      185045,
+      24750,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-cold2.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "1280-cold3.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M419.6082110074049 496.41944849101895 L475.6082110074049 537.419448491019 H509.6082110074049 M419.6082110074049 493.41944849101895 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        786,
+        750
+      ],
+      "colored": 23223,
+      "covered": 166267,
+      "hash": -332911443,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "1280-cold3.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "1280-cold3.png"
+  },
+  {
+    "width": 1280,
+    "step": 3,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      166267,
+      23223,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "1280-cold3.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-base.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.58591141410443 219.43243776261778 L222.58591141410443 240 H256.58591141410443 M195.58591141410443 216.43243776261778 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5072,
+      "covered": 35793,
+      "hash": 220492149,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-base.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-base.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      35793,
+      5072,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-base.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "390-205.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M167.14228721543762 236.8552939364685 L194.14228721543762 240 H228.14228721543762 M167.14228721543762 233.8552939364685 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5404,
+      "covered": 40082,
+      "hash": 914216602,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-205.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-205.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      40082,
+      5404,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-205.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "F2",
+    "action": "超限位反馈且画面发生变化",
+    "expected": "超出 25 mm、模型像素变化",
+    "actual": "已限位，目标超出 25 mm",
+    "result": "是",
+    "screenshot": "390-205.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-return.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.58591141410443 219.43243776261778 L222.58591141410443 240 H256.58591141410443 M195.58591141410443 216.43243776261778 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5072,
+      "covered": 35793,
+      "hash": 220492149,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-return.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-return.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      35793,
+      5072,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-return.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "V2",
+    "action": "复原模型帧",
+    "expected": 220492149,
+    "actual": 220492149,
+    "result": "是",
+    "screenshot": "390-return.png"
+  },
+  {
+    "width": 390,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 \"\" 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      220492149
+    ],
+    "result": "是",
+    "screenshot": "390-bad0.png"
+  },
+  {
+    "width": 390,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 -2 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      220492149
+    ],
+    "result": "是",
+    "screenshot": "390-bad1.png"
+  },
+  {
+    "width": 390,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 \"no\" 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      220492149
+    ],
+    "result": "是",
+    "screenshot": "390-bad2.png"
+  },
+  {
+    "width": 390,
+    "step": "错误",
+    "code": "F3",
+    "action": "输入 241 后只提示错误",
+    "expected": "x 报错且保持 112／128 与原模型",
+    "actual": [
+      "拖动目标 x 请输入 0 到 240 之间的毫米数。",
+      112,
+      128,
+      220492149
+    ],
+    "result": "是",
+    "screenshot": "390-bad3.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=0 滑轨剩余啮合原值",
+    "expected": 240,
+    "actual": 240,
+    "result": "是",
+    "screenshot": "390-limit-0.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 240，抽出 0，各项误差 < 1e-6",
+    "actual": {
+      "x": 0,
+      "actual": 0,
+      "remaining": 240,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M236.64028893452945 194.28499136656887 L263.64028893452945 217.28499136656887 H297.64028893452945 M236.64028893452945 191.28499136656887 v6",
+      "cap": "WebGL2 就绪",
+      "length": "0 mm",
+      "remainingText": "240",
+      "actualText": "0",
+      "input": "0",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 180 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 4229,
+      "covered": 34057,
+      "hash": 942188207,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-limit-0.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      0,
+      "0",
+      "240",
+      1
+    ],
+    "actual": [
+      "0",
+      "0",
+      "240",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-limit-0.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      34057,
+      4229,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-limit-0.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=179.125 滑轨剩余啮合原值",
+    "expected": 60.875,
+    "actual": 60.875,
+    "result": "是",
+    "screenshot": "390-limit-179.125.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60.875，抽出 179.125，各项误差 < 1e-6",
+    "actual": {
+      "x": 179.125,
+      "actual": 179.125,
+      "remaining": 60.875,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 179.125,
+          "front": 299.125,
+          "rear": 59.125,
+          "depth": 240,
+          "inside": 60.875,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M167.5275389421211 236.6193118626705 L194.5275389421211 240 H228.5275389421211 M167.5275389421211 233.6193118626705 v6",
+      "cap": "WebGL2 就绪",
+      "length": "179.13 mm",
+      "remainingText": "60.88",
+      "actualText": "179.13",
+      "input": "179.125",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 0.88 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5403,
+      "covered": 40019,
+      "hash": 1559296199,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-limit-179.125.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      179.125,
+      "179.13",
+      "60.88",
+      1
+    ],
+    "actual": [
+      "179.125",
+      "179.13",
+      "60.88",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-limit-179.125.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      40019,
+      5403,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-limit-179.125.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=180 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "390-limit-180.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 180,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M167.14228721543762 236.8552939364685 L194.14228721543762 240 H228.14228721543762 M167.14228721543762 233.8552939364685 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "180",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已到达限位，保留 60 mm 啮合",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5404,
+      "covered": 40082,
+      "hash": 914216602,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-limit-180.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      180,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "180",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-limit-180.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      40082,
+      5404,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-limit-180.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q1",
+    "action": "x=240 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "390-limit-240.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 240,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M167.14228721543762 236.8552939364685 L194.14228721543762 240 H228.14228721543762 M167.14228721543762 233.8552939364685 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "240",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 60 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5404,
+      "covered": 40082,
+      "hash": 914216602,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-limit-240.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      240,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "240",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-limit-240.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      40082,
+      5404,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-limit-240.png"
+  },
+  {
+    "width": 390,
+    "step": "边界",
+    "code": "Q3",
+    "action": "目标 205 与 240 停于同一位置",
+    "expected": 914216602,
+    "actual": 914216602,
+    "result": "是",
+    "screenshot": "390-limit-240.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "390-side.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": true
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M58.16279069767426 160.86511627906978 V114.86511627906978 v4 H160.3023255813952 v-4 V160.86511627906978",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 190,
+      "covered": 20382,
+      "hash": 1437489608,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-side.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-side.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      20382,
+      190,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-side.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "V3",
+    "action": "正交视图与测量长度",
+    "expected": "相机切换，刻线投影误差 < 1e-6",
+    "actual": [
+      {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": true
+      },
+      0
+    ],
+    "result": "是",
+    "screenshot": "390-side.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "390-zoom.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1.12,
+        "side": true
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M43.18232558139514 160.72893023255813 V114.72893023255813 v4 H157.5786046511626 v-4 V160.72893023255813",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 236,
+      "covered": 25511,
+      "hash": 985068038,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-zoom.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-zoom.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      25511,
+      236,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-zoom.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "F4",
+    "action": "放大不改行程",
+    "expected": "比例 >1，内容不变",
+    "actual": 1.12,
+    "result": "是",
+    "screenshot": "390-zoom.png"
+  },
+  {
+    "width": 390,
+    "step": "侧视",
+    "code": "F4",
+    "action": "视角复位保留目标",
+    "expected": [
+      205,
+      914216602
+    ],
+    "actual": [
+      205,
+      914216602
+    ],
+    "result": "是",
+    "screenshot": "390-home.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=168 滑轨剩余啮合原值",
+    "expected": 72,
+    "actual": 72,
+    "result": "是",
+    "screenshot": "390-drag.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 72，抽出 168，各项误差 < 1e-6",
+    "actual": {
+      "x": 168,
+      "actual": 168,
+      "remaining": 72,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": 1,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 168,
+          "front": 288,
+          "rear": 48,
+          "depth": 240,
+          "inside": 72,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M172.3800839582762 233.64693417608967 L199.3800839582762 240 H233.3800839582762 M172.3800839582762 230.64693417608967 v6",
+      "cap": "WebGL2 就绪",
+      "length": "168 mm",
+      "remainingText": "72",
+      "actualText": "168",
+      "input": "168",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 12 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5350,
+      "covered": 39231,
+      "hash": 812173902,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-drag.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      168,
+      "168",
+      "72",
+      1
+    ],
+    "actual": [
+      "168",
+      "168",
+      "72",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-drag.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      39231,
+      5350,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-drag.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F5",
+    "action": "拖动三维拉手",
+    "expected": "抽出量 >112 且选择第二层",
+    "actual": [
+      168,
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-drag.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F6",
+    "action": "拖动背景",
+    "expected": "改变镜头，未选别层或改变目标",
+    "actual": [
+      {
+        "yaw": 55.84,
+        "pitch": 24.9,
+        "zoom": 1,
+        "side": false
+      },
+      1,
+      168
+    ],
+    "result": "是",
+    "screenshot": "390-orbit.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-first.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 0,
+      "selection": 0,
+      "rails": [
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.87698167559213 178.48536313366435 L222.8769816755921 201.48536313366435 H256.8769816755921 M195.87698167559213 175.48536313366435 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第一层 · 六支彩铅、钢尺与橡皮",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "0",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5192,
+      "covered": 35809,
+      "hash": -89518082,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-first.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      0
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      0
+    ],
+    "result": "是",
+    "screenshot": "390-first.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      35809,
+      5192,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-first.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F6",
+    "action": "点击可见上层拉手",
+    "expected": 0,
+    "actual": 0,
+    "result": "是",
+    "screenshot": "390-first.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F6",
+    "action": "点击遮住中层的外壳",
+    "expected": "仍为第一层",
+    "actual": [
+      0,
+      0
+    ],
+    "result": "是",
+    "screenshot": "390-plate.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-third.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 2,
+      "selection": 2,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 8.038873388460929e-14,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.30770894772078 258.5693014695071 L222.3077089477208 240 H256.3077089477208 M195.30770894772078 255.56930146950708 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第三层 · 比例尺与三支针管笔",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "2",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 4761,
+      "covered": 39839,
+      "hash": -1837051353,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-third.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      2
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      2
+    ],
+    "result": "是",
+    "screenshot": "390-third.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      39839,
+      4761,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-third.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q1",
+    "action": "x=113 滑轨剩余啮合原值",
+    "expected": 127,
+    "actual": 127,
+    "result": "是",
+    "screenshot": "390-slider.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 127，抽出 113，各项误差 < 1e-6",
+    "actual": {
+      "x": 113,
+      "actual": 113,
+      "remaining": 127,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 2,
+      "selection": 2,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 113,
+          "front": 233,
+          "rear": -7,
+          "depth": 240,
+          "inside": 127,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M194.91888513385075 258.8358562480005 L221.91888513385075 240 H255.91888513385075 M194.91888513385075 255.83585624800048 v6",
+      "cap": "WebGL2 就绪",
+      "length": "113 mm",
+      "remainingText": "127",
+      "actualText": "113",
+      "input": "113",
+      "detail": "第三层 · 比例尺与三支针管笔",
+      "message": "距限位还有 67 mm",
+      "error": "",
+      "selected": "2",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 4782,
+      "covered": 39902,
+      "hash": 505123632,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-slider.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      113,
+      "113",
+      "127",
+      2
+    ],
+    "actual": [
+      "113",
+      "113",
+      "127",
+      2
+    ],
+    "result": "是",
+    "screenshot": "390-slider.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      39902,
+      4782,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-slider.png"
+  },
+  {
+    "width": 390,
+    "step": "拨动",
+    "code": "F7",
+    "action": "档位控件键盘 +1",
+    "expected": 113,
+    "actual": 113,
+    "result": "是",
+    "screenshot": "390-slider.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-reset1.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.58591141410443 219.43243776261778 L222.58591141410443 240 H256.58591141410443 M195.58591141410443 216.43243776261778 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5072,
+      "covered": 35793,
+      "hash": 220492149,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-reset1.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-reset1.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      35793,
+      5072,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-reset1.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "F8",
+    "action": "第 1 次重置，清除选中项",
+    "expected": [
+      220492149,
+      null
+    ],
+    "actual": [
+      220492149,
+      null
+    ],
+    "result": "是",
+    "screenshot": "390-reset1.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-reset2.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.58591141410443 219.43243776261778 L222.58591141410443 240 H256.58591141410443 M195.58591141410443 216.43243776261778 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5072,
+      "covered": 35793,
+      "hash": 220492149,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-reset2.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-reset2.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      35793,
+      5072,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-reset2.png"
+  },
+  {
+    "width": 390,
+    "step": "连续复位",
+    "code": "F8",
+    "action": "第 2 次重置，清除选中项",
+    "expected": [
+      220492149,
+      null
+    ],
+    "actual": [
+      220492149,
+      null
+    ],
+    "result": "是",
+    "screenshot": "390-reset2.png"
+  },
+  {
+    "width": 390,
+    "step": "启动错误",
+    "code": "F9",
+    "action": "启动 missing",
+    "expected": " x ",
+    "actual": "case.json 的 x 应为 0 到 240 之间的数值。",
+    "result": "是",
+    "screenshot": "390-missing.png"
+  },
+  {
+    "width": 390,
+    "step": "启动错误",
+    "code": "F9",
+    "action": "启动 string",
+    "expected": " x ",
+    "actual": "case.json 的 x 应为 0 到 240 之间的数值。",
+    "result": "是",
+    "screenshot": "390-string.png"
+  },
+  {
+    "width": 390,
+    "step": "启动错误",
+    "code": "F9",
+    "action": "启动 gl",
+    "expected": "WebGL2",
+    "actual": "未检测到 WebGL2。请在 Chromium 开启硬件加速或切换支持 WebGL2 的设备。",
+    "result": "是",
+    "screenshot": "390-gl.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-cold1.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.58591141410443 219.43243776261778 L222.58591141410443 240 H256.58591141410443 M195.58591141410443 216.43243776261778 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5072,
+      "covered": 35793,
+      "hash": 220492149,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-cold1.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-cold1.png"
+  },
+  {
+    "width": 390,
+    "step": 1,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      35793,
+      5072,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-cold1.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "Q1",
+    "action": "x=205 滑轨剩余啮合原值",
+    "expected": 60,
+    "actual": 60,
+    "result": "是",
+    "screenshot": "390-cold2.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 60，抽出 180，各项误差 < 1e-6",
+    "actual": {
+      "x": 205,
+      "actual": 180,
+      "remaining": 60,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 180,
+          "front": 300,
+          "rear": 60,
+          "depth": 240,
+          "inside": 60,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M167.14228721543762 236.8552939364685 L194.14228721543762 240 H228.14228721543762 M167.14228721543762 233.8552939364685 v6",
+      "cap": "WebGL2 就绪",
+      "length": "180 mm",
+      "remainingText": "60",
+      "actualText": "180",
+      "input": "205",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "已限位，目标超出 25 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5404,
+      "covered": 40082,
+      "hash": 914216602,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-cold2.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      205,
+      "180",
+      "60",
+      1
+    ],
+    "actual": [
+      "205",
+      "180",
+      "60",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-cold2.png"
+  },
+  {
+    "width": 390,
+    "step": 2,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      40082,
+      5404,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-cold2.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "Q1",
+    "action": "x=112 滑轨剩余啮合原值",
+    "expected": 128,
+    "actual": 128,
+    "result": "是",
+    "screenshot": "390-cold3.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "Q2",
+    "action": "独立投影、滑轨网格、拉手、各层矩阵",
+    "expected": "啮合 128，抽出 112，各项误差 < 1e-6",
+    "actual": {
+      "x": 112,
+      "actual": 112,
+      "remaining": 128,
+      "pose": {
+        "yaw": 36,
+        "pitch": 21,
+        "zoom": 1,
+        "side": false
+      },
+      "layer": 1,
+      "selection": null,
+      "rails": [
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 112,
+          "front": 232,
+          "rear": -8,
+          "depth": 240,
+          "inside": 128,
+          "alignment": 0,
+          "count": 900
+        },
+        {
+          "travel": 0,
+          "front": 120,
+          "rear": -120,
+          "depth": 240,
+          "inside": 240,
+          "alignment": 0,
+          "count": 900
+        }
+      ],
+      "markError": 0,
+      "sideError": 0,
+      "plane": "block",
+      "path": "M195.58591141410443 219.43243776261778 L222.58591141410443 240 H256.58591141410443 M195.58591141410443 216.43243776261778 v6",
+      "cap": "WebGL2 就绪",
+      "length": "112 mm",
+      "remainingText": "128",
+      "actualText": "112",
+      "input": "112",
+      "detail": "第二层 · 三列渐变色卡",
+      "message": "距限位还有 68 mm",
+      "error": "",
+      "selected": "1",
+      "clip": [],
+      "overflow": 0,
+      "size": [
+        366,
+        324
+      ],
+      "colored": 5072,
+      "covered": 35793,
+      "hash": 220492149,
+      "glError": 0
+    },
+    "result": "是",
+    "screenshot": "390-cold3.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "F1",
+    "action": "输入、状态、面板和标记同步",
+    "expected": [
+      112,
+      "112",
+      "128",
+      1
+    ],
+    "actual": [
+      "112",
+      "112",
+      "128",
+      1
+    ],
+    "result": "是",
+    "screenshot": "390-cold3.png"
+  },
+  {
+    "width": 390,
+    "step": 3,
+    "code": "V1",
+    "action": "可见实体、标记、视口边界、文字碰撞和 GL",
+    "expected": "着色像素 >10000、橙红面 >150、无溢出或 GL 错误、尺寸可见",
+    "actual": [
+      35793,
+      5072,
+      [],
+      0,
+      0,
+      "block"
+    ],
+    "result": "是",
+    "screenshot": "390-cold3.png"
+  }
+]

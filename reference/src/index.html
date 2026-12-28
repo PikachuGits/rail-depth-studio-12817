@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>抽屉灯箱 · 叠物设计 STAK</title>
+<link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./three.js"}}</script>
+</head>
+<body>
+<header><div class="brand"><img alt="" src="./mark.svg" width="32" height="32">STAK</div><span class="divider"></span>叠物设计<span class="spacer"></span><span id="cap">正在检测 WebGL2</span></header>
+<main>
+<section id="stage" aria-label="产品模型">
+  <canvas id="scene" aria-label="三抽工具箱，拖动拉手开合，拖动背景旋转视角"></canvas>
+  <svg id="dimension" aria-hidden="true"><path id="ticks"/><g id="callout"><rect x="-39" y="-13" width="78" height="26" rx="5"/><text y="4" text-anchor="middle" id="length"></text></g></svg>
+  <div class="views"><button id="view" aria-pressed="true">立体视图</button><button id="side" aria-pressed="false">侧视测量</button></div>
+  <div class="toolbar">
+    <button id="home" title="视角复位" aria-label="视角复位"><svg viewBox="0 0 24 24"><path d="M4 9V3m0 6h6M4 9a8.4 8.4 0 1 1 1 8"/></svg></button>
+    <button id="minus" title="缩小" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button id="plus" title="放大" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+  </div>
+  <p class="hint" id="hint">拖动拉手开合 · 拖动背景旋转</p>
+  <div id="fatal" hidden role="alert"></div>
+</section>
+<aside>
+  <div class="eyebrow">D–03 <i></i> STUDIO SERIES</div>
+  <h1>抽屉灯箱</h1>
+  <p class="sub">三层设计工具箱<span>／</span>滑轨行程演示</p>
+  <div class="rule"></div>
+  <h2>抽屉层位</h2>
+  <div class="layers" role="group" aria-label="选择抽屉"><button data-i="0"></button><button data-i="1"></button><button data-i="2"></button></div>
+  <p id="details" aria-live="polite"></p>
+  <div class="row"><h2><label for="x">拖动目标</label></h2><button id="reset"><svg viewBox="0 0 24 24"><path d="M4 9V3m0 6h6M4 9a8.4 8.4 0 1 1 1 8"/></svg>重置</button></div>
+  <form novalidate><div class="input"><input id="x" aria-describedby="error" inputmode="decimal" autocomplete="off" maxlength="25"><span>mm</span></div><button type="submit" id="apply">确认</button></form>
+  <p role="alert" id="error"></p>
+  <div class="range">
+    <input type="range" min="0" max="240" step="1" id="slide" aria-label="拖动目标（毫米）">
+    <div class="scalelabels"><span>0</span><span>180 限位</span><span>240</span></div>
+  </div>
+  <div class="stats" aria-live="polite">
+    <div><label for="actual">实际抽出</label><div><output id="actual"></output> mm</div></div>
+    <div><label for="remaining">滑轨剩余啮合</label><div><output id="remaining"></output> mm</div></div>
+  </div>
+  <div class="notice"><b></b><span id="message"></span></div>
+</aside>
+</main>
+<footer><span>STAK  /  OBJECT STUDIES</span><span>01 — 03 &nbsp; · &nbsp; UNIT MM</span></footer>
+<script type="module" src="./app.js"></script>
+</body></html>

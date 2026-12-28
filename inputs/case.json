@@ -1,0 +1,10 @@
+{
+  "x": 112,
+  "depth": 240,
+  "minimum": 60,
+  "layers": [
+    {"name": "绘图", "contents": "六支彩铅、钢尺与橡皮"},
+    {"name": "配色", "contents": "三列渐变色卡"},
+    {"name": "制图", "contents": "比例尺与三支针管笔"}
+  ]
+}

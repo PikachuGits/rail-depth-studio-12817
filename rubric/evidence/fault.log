@@ -1,0 +1,15 @@
+
+> lumen-drawer@1.0.0 fault
+> node ../rubric/check.mjs fault
+
+fault Chromium 160.0.8195.19 DPR=1
+1280 独立重建 第1步 112 112 128 128
+Error: 1280 第2步 Q1 x=205 滑轨剩余啮合原值 期望 60 实测 128
+    at check (file://PACKAGE/rubric/check.mjs:21:18)
+    at verify (file://PACKAGE/rubric/check.mjs:70:3)
+    at file://PACKAGE/rubric/check.mjs:90:7
+    at async pageAt (file://PACKAGE/rubric/check.mjs:44:5)
+    at async fresh (file://PACKAGE/rubric/check.mjs:54:3)
+    at async repeat (file://PACKAGE/rubric/check.mjs:83:5)
+    at async file://PACKAGE/rubric/check.mjs:194:5
+1

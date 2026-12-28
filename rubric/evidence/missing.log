@@ -1,0 +1,14 @@
+
+> lumen-drawer@1.0.0 audit:files
+> node ../rubric/inventory.mjs
+
+file://PACKAGE/rubric/inventory.mjs:24
+  if(!all.includes(name))throw Error('缺失材料 '+name)
+                               ^
+
+Error: 缺失材料 rubric/evidence/390-side.png
+    at file://PACKAGE/rubric/inventory.mjs:24:32
+
+Node.js v22.22.3
+
+Exit code 1
